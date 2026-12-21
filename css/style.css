@@ -1,0 +1,170 @@
+:root {
+  --primary: #007D77;
+  --primary-dark: #005F5B;
+  --accent: #16B3AC;
+  --secondary: #4D7C0F;
+  --soft-mint: #ECFDF5;
+  --bg-body: #FFFFFF;
+  --bg-muted: #F8FAFC;
+  --text-main: #0F172A;
+  --text-muted: #475569;
+  --border-color: #CBD5E1;
+  --error: #B91C1C;
+}
+
+body.dark-mode {
+  --bg-body: #0F172A;
+  --bg-muted: #1E293B;
+  --text-main: #F8FAFC;
+  --text-muted: #CBD5E1;
+  --soft-mint: #134E4A;
+  --border-color: #334155;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, sans-serif;
+  background-color: var(--bg-body);
+  color: var(--text-main);
+  line-height: 1.6;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+/* Navbar & Footer */
+.navbar {
+  background-color: var(--bg-body);
+  border-bottom: 1px solid var(--border-color);
+}
+
+.navbar-brand {
+  color: var(--primary) !important;
+  font-weight: 700;
+}
+
+.nav-link {
+  color: var(--text-main) !important;
+  font-weight: 500;
+}
+
+.nav-link.active, .nav-link:hover {
+  color: var(--primary) !important;
+}
+
+footer {
+  background-color: var(--bg-muted);
+  border-top: 1px solid var(--border-color);
+  color: var(--text-muted);
+}
+
+/* Tombol & Lencana SATUSEHAT */
+.btn-tosca {
+  background-color: var(--primary);
+  color: #FFFFFF;
+  border: none;
+  border-radius: 10px;
+  font-weight: 600;
+  padding: 0.6rem 1.25rem;
+}
+
+.btn-tosca:hover {
+  background-color: var(--primary-dark);
+  color: #FFFFFF;
+}
+
+.btn-outline-tosca {
+  border: 2px solid var(--primary);
+  color: var(--primary);
+  border-radius: 10px;
+  font-weight: 600;
+  padding: 0.55rem 1.2rem;
+}
+
+.btn-outline-tosca:hover {
+  background-color: var(--primary);
+  color: #FFFFFF;
+}
+
+.badge-poli {
+  background-color: var(--soft-mint);
+  color: var(--primary);
+  border: 1px solid var(--accent);
+  font-weight: 600;
+}
+
+.badge-status {
+  background-color: #ECFCCB;
+  color: var(--secondary);
+  font-weight: 600;
+}
+
+/* Kartu & Hero Section */
+.hero-box {
+  background: linear-gradient(135deg, var(--soft-mint) 0%, var(--bg-body) 100%);
+  border: 1px solid var(--border-color);
+  border-radius: 16px;
+}
+
+.card-klinik {
+  background-color: var(--bg-body);
+  color: var(--text-main);
+  border: 1px solid var(--border-color);
+  border-radius: 14px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card-klinik:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(0, 125, 119, 0.08);
+}
+
+.section-muted {
+  background-color: var(--bg-muted);
+}
+
+/* Validasi Form */
+.error-msg {
+  color: var(--error);
+  font-size: 0.85rem;
+  font-weight: 500;
+  margin-top: 4px;
+  display: none;
+}
+
+.input-invalid {
+  border-color: var(--error) !important;
+  box-shadow: 0 0 0 0.2rem rgba(185, 28, 28, 0.15) !important;
+}
+
+/* Media Query 1: Tablet (<= 768px) */
+@media (max-width: 768px) {
+  .hero-box {
+    padding: 1.75rem !important;
+  }
+}
+
+/* Media Query 2: Ponsel Kecil (<= 360px) */
+@media (max-width: 360px) {
+  h1 {
+    font-size: 1.4rem;
+  }
+  .btn-tosca, .btn-outline-tosca {
+    width: 100%;
+    margin-bottom: 0.5rem;
+  }
+}
+
+/* Bonus Print Stylesheet untuk Tiket Antrean */
+@media print {
+  body * {
+    visibility: hidden;
+  }
+  #areaCetakAntrean, #areaCetakAntrean * {
+    visibility: visible;
+  }
+  #areaCetakAntrean {
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 100%;
+    padding: 20px;
+  }
+}
