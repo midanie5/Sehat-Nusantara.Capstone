@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jadwal Dokter - Klinik Pratama Sehat Nusantara</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar navbar-expand-lg sticky-top py-3">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+          <span class="badge bg-success rounded-3 px-2 py-1" style="background-color: #007D77 !important;">+</span>
+          Klinik Sehat Nusantara
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navMenu">
+          <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+            <li class="nav-item"><a class="nav-link" href="index.html">Beranda</a></li>
+            <li class="nav-item"><a class="nav-link" href="layanan.html">Layanan</a></li>
+            <li class="nav-item"><a class="nav-link active" href="dokter.html">Jadwal Dokter</a></li>
+            <li class="nav-item"><button id="btn-darkmode" class="btn btn-sm btn-outline-secondary" type="button">Mode Gelap</button></li>
+            <li class="nav-item"><a class="btn btn-tosca" href="pendaftaran.html">Daftar Online</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="py-5">
+    <section class="container">
+      <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-center mb-4 gap-3">
+        <div>
+          <h1 class="fw-bold mb-1">Jadwal Praktik Dokter</h1>
+          <p class="mb-0" style="color: var(--text-muted);">Gunakan filter poliklinik di bawah untuk melihat jadwal dokter secara langsung.</p>
+        </div>
+        <button id="btn-toggle-tabel" class="btn btn-outline-tosca btn-sm" type="button">Sembunyikan Ringkasan Tabel</button>
+      </div>
+
+      <!-- Tombol Filter DOM (Pertemuan 4 & 6) -->
+      <div class="d-flex flex-wrap gap-2 mb-4" id="filter-poli-group">
+        <button type="button" class="btn btn-tosca filter-btn" data-poli="Semua">Semua Poli</button>
+        <button type="button" class="btn btn-outline-tosca filter-btn" data-poli="Umum">Poli Umum</button>
+        <button type="button" class="btn btn-outline-tosca filter-btn" data-poli="Gigi">Poli Gigi</button>
+        <button type="button" class="btn btn-outline-tosca filter-btn" data-poli="KIA">Poli KIA</button>
+        <button type="button" class="btn btn-outline-tosca filter-btn" data-poli="Gizi">Poli Gizi</button>
+      </div>
+
+      <!-- Kontainer Kartu Dokter (Dirender via JS) -->
+      <div class="row g-4 mb-5" id="container-kartu-dokter"></div>
+
+      <!-- Tabel Jadwal Semantik (Pertemuan 1) -->
+      <div id="wrapper-tabel-jadwal" class="table-responsive">
+        <h2 class="h5 fw-bold mb-3">Tabel Ringkasan Jadwal Praktik Mingguan</h2>
+        <table class="table table-bordered align-middle">
+          <thead style="background-color: var(--primary); color: #FFFFFF;">
+            <tr>
+              <th>Nama Dokter</th>
+              <th>Poliklinik</th>
+              <th>Hari Praktik</th>
+              <th>Jam Praktik</th>
+            </tr>
+          </thead>
+          <tbody id="tbody-jadwal-dokter"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="py-4 mt-5">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+      <div>
+        <strong style="color: var(--primary);">Klinik Pratama “Sehat Nusantara”</strong><br>
+        <small>Jl. Brawijaya No. 45, Kota Kediri, Jawa Timur | Telp: (0354) 681234</small>
+      </div>
+      <small>&copy; 2026 Klinik Pratama Sehat Nusantara.</small>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
