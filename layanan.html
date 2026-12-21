@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Layanan Poliklinik - Klinik Pratama Sehat Nusantara</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar navbar-expand-lg sticky-top py-3">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+          <span class="badge bg-success rounded-3 px-2 py-1" style="background-color: #007D77 !important;">+</span>
+          Klinik Sehat Nusantara
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navMenu">
+          <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+            <li class="nav-item"><a class="nav-link" href="index.html">Beranda</a></li>
+            <li class="nav-item"><a class="nav-link active" href="layanan.html">Layanan</a></li>
+            <li class="nav-item"><a class="nav-link" href="dokter.html">Jadwal Dokter</a></li>
+            <li class="nav-item"><button id="btn-darkmode" class="btn btn-sm btn-outline-secondary" type="button">Mode Gelap</button></li>
+            <li class="nav-item"><a class="btn btn-tosca" href="pendaftaran.html">Daftar Online</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="py-5">
+    <section class="container mb-5">
+      <h1 class="fw-bold mb-2">Daftar Poliklinik &amp; Layanan Medis</h1>
+      <p class="mb-4" style="color: var(--text-muted);">Pilih poliklinik sesuai kebutuhan keluhan Anda sebelum melakukan pendaftaran kunjungan.</p>
+
+      <div class="row g-4">
+        <div class="col-md-6">
+          <div class="card-klinik p-4 h-100 d-flex flex-column justify-content-between">
+            <div>
+              <span class="badge badge-poli mb-2">Poliklinik Umum</span>
+              <h2 class="h4 fw-bold">Layanan Pemeriksaan &amp; Pengobatan Umum</h2>
+              <p style="color: var(--text-muted);">Penanganan penyakit akut maupun kronis ringan, pemeriksaan tekanan darah, gula darah sewaktu, perawatan luka, dan rujukan faskes lanjutan.</p>
+              <ul>
+                <li>Jam Operasional: Senin – Sabtu (08.00 – 13.00 WIB)</li>
+                <li>Estimasi Biaya Konsultasi: Rp 50.000</li>
+              </ul>
+            </div>
+            <a href="pendaftaran.html" class="btn btn-tosca mt-3">Daftar Poli Umum</a>
+          </div>
+        </div>
+
+        <div class="col-md-6">
+          <div class="card-klinik p-4 h-100 d-flex flex-column justify-content-between">
+            <div>
+              <span class="badge badge-poli mb-2">Poliklinik Gigi</span>
+              <h2 class="h4 fw-bold">Perawatan Kesehatan Gigi &amp; Mulut</h2>
+              <p style="color: var(--text-muted);">Pemeriksaan rutin gigi, pembersihan karang gigi (scaling), penambalan estetik, pencabutan gigi sulung maupun permanen.</p>
+              <ul>
+                <li>Jam Operasional: Senin, Rabu, Jumat (09.00 – 14.00 WIB)</li>
+                <li>Estimasi Biaya Konsultasi: Rp 75.000</li>
+              </ul>
+            </div>
+            <a href="pendaftaran.html" class="btn btn-tosca mt-3">Daftar Poli Gigi</a>
+          </div>
+        </div>
+
+        <div class="col-md-6">
+          <div class="card-klinik p-4 h-100 d-flex flex-column justify-content-between">
+            <div>
+              <span class="badge badge-poli mb-2">Poliklinik KIA</span>
+              <h2 class="h4 fw-bold">Kesehatan Ibu &amp; Anak</h2>
+              <p style="color: var(--text-muted);">Pemeriksaan kehamilan (ANC), konsultasi laktasi, imunisasi dasar lengkap bayi dan balita, serta pemantauan status gizi anak.</p>
+              <ul>
+                <li>Jam Operasional: Selasa – Kamis (08.30 – 13.00 WIB)</li>
+                <li>Estimasi Biaya Konsultasi: Rp 85.000</li>
+              </ul>
+            </div>
+            <a href="pendaftaran.html" class="btn btn-tosca mt-3">Daftar Poli KIA</a>
+          </div>
+        </div>
+
+        <div class="col-md-6">
+          <div class="card-klinik p-4 h-100 d-flex flex-column justify-content-between">
+            <div>
+              <span class="badge badge-poli mb-2">Poliklinik Gizi</span>
+              <h2 class="h4 fw-bold">Konsultasi Gizi &amp; Terapi Diet Medis</h2>
+              <p style="color: var(--text-muted);">Penyusunan rencana diet personal untuk pengelolaan berat badan, diabetes melitus, hipertensi, dan pemulihan pasca sakit.</p>
+              <ul>
+                <li>Jam Operasional: Rabu &amp; Sabtu (09.00 – 13.00 WIB)</li>
+                <li>Estimasi Biaya Konsultasi: Rp 70.000</li>
+              </ul>
+            </div>
+            <a href="pendaftaran.html" class="btn btn-tosca mt-3">Daftar Poli Gizi</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Komponen Interaktif Bootstrap: Accordion (Pertemuan 7) -->
+    <section class="container">
+      <h2 class="h4 fw-bold mb-3">Pertanyaan Umum Pasien (FAQ)</h2>
+      <div class="accordion" id="accordionFaq">
+        <div class="accordion-item">
+          <h3 class="accordion-header">
+            <button class="accordion-button fw-semibold" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+              Dokumen apa saja yang wajib dibawa saat datang ke klinik?
+            </button>
+          </h3>
+          <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#accordionFaq">
+            <div class="accordion-body">
+              Pasien cukup menunjukkan <strong>Nomor Antrean Simulasi</strong> (tangkapan layar atau hasil cetak) beserta KTP/KK asli untuk verifikasi identitas di meja resepsionis.
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h3 class="accordion-header">
+            <button class="accordion-button collapsed fw-semibold" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+              Berapa menit sebelum jadwal praktik pasien harus hadir?
+            </button>
+          </h3>
+          <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#accordionFaq">
+            <div class="accordion-body">
+              Pasien diharapkan hadir maksimal <strong>15 menit sebelum jadwal praktik dimulai</strong> untuk pemeriksaan tanda-tanda vital (tekanan darah dan suhu tubuh).
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="py-4 mt-5">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+      <div>
+        <strong style="color: var(--primary);">Klinik Pratama “Sehat Nusantara”</strong><br>
+        <small>Jl. Brawijaya No. 45, Kota Kediri, Jawa Timur | Telp: (0354) 681234</small>
+      </div>
+      <small>&copy; 2026 Klinik Pratama Sehat Nusantara.</small>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
